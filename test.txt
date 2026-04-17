@@ -1,0 +1,9 @@
+Google Colab is available in VS Code!
+logo.webp
+
+Try the new Google Colab extension for Visual Studio Code. You can get up and running in just a few clicks:
+
+In VS Code, open the Extensions view and search for 'Google Colab' to install.
+Open the kernel selector by creating or opening any .ipynb notebook file in your local workspace and either running a cell or clicking the Select Kernel button in the top right.
+Click Colab and then select your desired runtime, sign in with your Google account, and you're all set!
+See more details in our announcement blog here.
